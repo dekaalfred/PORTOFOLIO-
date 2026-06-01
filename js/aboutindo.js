@@ -1,5 +1,5 @@
 // about.js
-const text = `Saya Deka Alfred Ibnu Kiswanto, seorang siswa berusia 16 tahun dengan hasrat mendalam terhadap desain dan pengembangan web. Sejak kecil, saya selalu tertarik dengan bagaimana teknologi dapat membentuk cara orang berinteraksi dengan informasi dan pengalaman. Saya menikmati membuat situs web yang menarik secara visual, mudah digunakan, dan responsif, yang tidak hanya terlihat bagus tetapi juga menyelesaikan masalah nyata.
+const text = `Saya Deka Alfred Ibnu Kiswanto, seorang siswa berusia 17 tahun dengan hasrat mendalam terhadap desain dan pengembangan web. Sejak kecil, saya selalu tertarik dengan bagaimana teknologi dapat membentuk cara orang berinteraksi dengan informasi dan pengalaman. Saya menikmati membuat situs web yang menarik secara visual, mudah digunakan, dan responsif, yang tidak hanya terlihat bagus tetapi juga menyelesaikan masalah nyata.
 
 Saya terus-menerus mempelajari teknologi baru dan tren desain untuk meningkatkan keterampilan saya, baik itu menjelajahi kerangka kerja front-end, bereksperimen dengan prinsip UI/UX, atau memahami bagaimana sistem back-end bekerja. Tujuan saya adalah terus berkembang sebagai desainer dan pengembang sambil berkontribusi pada proyek digital yang berdampak dan bermakna yang memberikan nilai bagi pengguna.`
 

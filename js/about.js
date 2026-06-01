@@ -1,5 +1,5 @@
 // about.js
-const text = `I’m Deka Alfred Ibnu Kiswanto, a 16-year-old student with a deep passion for design and web development. From a young age, I’ve been fascinated by how technology can shape the way people interact with information and experiences. I enjoy creating visually appealing, user-friendly, and responsive websites that not only look great but also solve real problems.
+const text = `I’m Deka Alfred Ibnu Kiswanto, a 17-year-old student with a deep passion for design and web development. From a young age, I’ve been fascinated by how technology can shape the way people interact with information and experiences. I enjoy creating visually appealing, user-friendly, and responsive websites that not only look great but also solve real problems.
 
 I’m constantly learning new technologies and design trends to improve my skills, whether it’s exploring front-end frameworks, experimenting with UI/UX principles, or understanding how back-end systems work. My goal is to keep growing as a designer and developer while contributing to impactful and meaningful digital projects that bring value to users.`;
 
